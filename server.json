@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.g7j/intelligence",
+  "title": "G7J Software & Infrastructure Due-Diligence Intelligence",
+  "description": "Read-only engineering due-diligence MCP server covering SaaS, AI tools, Cloud TCO, Open-Source supply chain health, Enterprise SSO Tax, 90-day outages, and LLM cost estimation.",
+  "websiteUrl": "https://www.g7j.com",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.g7j.com/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@g7j/mcp-server",
+      "version": "1.0.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/g7j-com/g7j-mcp-server",
+    "source": "github"
+  }
+}

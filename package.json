@@ -1,0 +1,38 @@
+{
+  "name": "@g7j/mcp-server",
+  "version": "1.0.0",
+  "mcpName": "com.g7j/intelligence",
+  "description": "Official read-only G7J Software, AI, Cloud, Open-Source & MCP Due-Diligence MCP Server (stdio-to-HTTP bridge to https://www.g7j.com/mcp).",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "g7j-mcp": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "server.json",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "g7j",
+    "due-diligence",
+    "saas",
+    "sso-tax",
+    "llm-benchmarks",
+    "cloud-tco"
+  ],
+  "homepage": "https://www.g7j.com/mcp",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/g7j-com/g7j-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/g7j-com/g7j-mcp-server/issues"
+  }
+}
